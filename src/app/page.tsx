@@ -86,7 +86,7 @@ export default function Home() {
       
        <div className="flex space-x-4">
         <a
-          href="https://chrome.google.com/webstore/detail/rabbit-hole" // Replace with actual Chrome Web Store URL
+          href="https://chromewebstore.google.com/detail/rabbit-hole/ioncdpmmlcegncggljkekjchnniflnai" // Replace with actual Chrome Web Store URL
           target="_blank"
           rel="noopener noreferrer"
           className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
